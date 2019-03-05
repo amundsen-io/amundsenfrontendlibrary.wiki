@@ -1,9 +1,11 @@
 The Amundsenfrontendlibrary wiki will be used to document the Amundsen application until a unified Amundsen project is created.
 
-[Overview]
+[[Overview]]
 
-[Search Service]
+[[Search Service]]
 
-[Metadata Service]
+[[Metadata Service]]
 
-[Databuilder]
+[[Databuilder]]
+
+[[Frontend]]
